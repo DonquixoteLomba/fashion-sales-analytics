@@ -1,14 +1,24 @@
+# Claude
+.claude/
+
+# Personal
+todo.txt
+
 # Python
 __pycache__/
 *.pyc
+*.pyo
 venv/
+.venv/
 
 # Node
 node_modules/
 dist/
+.next/
 
 # Env
 .env
+.env.local
 
 # IDE
 .vscode/
@@ -16,3 +26,18 @@ dist/
 
 # OS
 .DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Artifacts — только сгенерированные файлы бэкенда
+backend/forecast_plot.png
+
+# Logs
+*.log
+
+# Tests
+.pytest_cache/
